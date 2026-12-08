@@ -165,9 +165,10 @@ install_micro () {
 }
 
 install_shellcheck () {
-  mkdir -p bin
+  mkdir -p bin man/man1
   download 'https://github.com/koalaman/shellcheck/releases/download/stable/shellcheck-stable.linux.x86_64.tar.xz' --xz
   mv unpacked/shellcheck-stable/shellcheck bin/
+  mv unpacked/shellcheck-stable/shellcheck.1 man/man1/
   rm unpacked/shellcheck-stable/{LICENSE.txt,README.txt}
 }
 
